@@ -2,7 +2,7 @@
 
 **Ingeniero de Software** (ESPOCH) enfocado en el **Desarrollo Full Stack**, **Aplicaciones Móviles** y **Ingeniería/Análisis de Datos (ETL & BI)**. Apasionado por construir soluciones tecnológicas funcionales, automatizar procesos y transformar datos en decisiones estratégicas.
 
-🌍 Riobamba, Ecuador · 💼 Disponible para trabajo remoto
+🌍 Riobamba, Ecuador · 💼 Disponible para trabajo
 
 [![Portfolio](https://jeferson-charco.vercel.app/)
 [![LinkedIn](https://www.linkedin.com/in/jeferson-alexander-charco-tenesaca-4217592a3/)
