@@ -5,9 +5,15 @@
 **Ingeniero de Software | Desarrollo Full Stack, Móvil e Ingeniería de Datos**  
 Riobamba, Ecuador · Disponibilidad inmediata / Trabajo remoto
 
-[![Portafolio](https://img.shields.io/badge/Portafolio-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://jeferson-charco.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeferson-alex-charco)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alexcharco2002@gmail.com)
+<p>
+  <a href="https://jeferson-charco.vercel.app/"><img src="https://skillicons.dev/icons?i=vercel" height="36" alt="Portafolio" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/jeferson-alex-charco"><img src="https://skillicons.dev/icons?i=linkedin" height="36" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:alexcharco2002@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="36" alt="Email" /></a>
+</p>
+
+[Portafolio](https://jeferson-charco.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jeferson-alex-charco) · [Email](mailto:alexcharco2002@gmail.com)
 
 </div>
 
@@ -42,21 +48,21 @@ Ingeniero de Software en formación (ESPOCH) especializado en el **desarrollo de
 Plataforma web multiusuario para la administración de afiliados, lecturas de consumo, facturación e informes operativos con autenticación JWT, geolocalización de acometidas (Google Maps API), pagos en línea (PayPal API), emisión de comprobantes PDF y notificaciones SMTP.
 
 `React` · `FastAPI` · `PostgreSQL` · `SQLAlchemy` · `Pydantic` · `Docker` · `Vercel` · `Render`  
-[![Demo](https://img.shields.io/badge/Demo-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://sistema-web-hidro-sys.vercel.app)
+[![Demo en vivo](https://badgen.net/badge/Demo/en%20vivo/0F172A?icon=terminal)](https://sistema-web-hidro-sys.vercel.app)
 
 ### Telco Churn Analytics & Data Pipeline
 *Proyecto de Ingeniería y Análisis de Datos*  
 Pipeline ETL para extracción, depuración y transformación de datos de clientes en el sector de telecomunicaciones, modelado de indicadores de retención, segmentación de riesgos y diseño de paneles interactivos.
 
 `Python` · `SQL` · `PostgreSQL` · `ETL` · `Power BI` · `Looker Studio`  
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jennifferB/datathon-telco-churn)
+[![GitHub](https://badgen.net/badge/GitHub/repositorio/181717?icon=github)](https://github.com/jennifferB/datathon-telco-churn)
 
 ### Hade — Asistente Personal Móvil con Inteligencia Artificial
 *Proyecto Personal · Desarrollo Móvil e IA*  
 Aplicación Android con asistente conversacional integrado mediante OpenRouter API, interacción por voz (`speech_to_text` y `flutter_tts`) y almacenamiento local en SQLite para tareas, notas y memoria persistente.
 
 `Flutter` · `Dart` · `OpenRouter API` · `SQLite`  
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/alexcharco2002/HadeAsistentePersonal)
+[![GitHub](https://badgen.net/badge/GitHub/repositorio/181717?icon=github)](https://github.com/alexcharco2002/HadeAsistentePersonal)
 
 ---
 
