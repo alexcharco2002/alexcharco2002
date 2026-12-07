@@ -4,8 +4,8 @@
 
 🌍 Riobamba, Ecuador · 💼 Disponible para trabajo remoto
 
-[![Portfolio](https://img.shields.io/badge/Portafolio-jeferson--charco.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://jeferson-charco.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jeferson--alex--charco-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeferson-alex-charco)
+[![Portfolio](https://jeferson-charco.vercel.app/)
+[![LinkedIn](https://www.linkedin.com/in/jeferson-alexander-charco-tenesaca-4217592a3/)
 [![Email](https://img.shields.io/badge/Email-alexcharco2002%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexcharco2002@gmail.com)
 
 ---
